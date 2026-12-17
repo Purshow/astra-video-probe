@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="152" viewBox="0 0 720 152" role="img" aria-labelledby="title desc">
+  <title id="title">trace5 · Frame pairs and estimated token savings</title>
+  <desc id="desc">Frames 1 and 8 are unpaired. Pairing 2 with 3 saves 74 tokens, 4 with 5 saves 8, and 6 with 7 saves 37.</desc>
+  <rect width="720" height="152" rx="12" fill="#f4f7fb"/>
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" text-anchor="middle" font-size="19" font-weight="500" fill="#425573">
+    <text x="60" y="25">01</text>
+    <text x="154" y="25">02</text>
+    <text x="230" y="25">03</text>
+    <text x="322" y="25">04</text>
+    <text x="398" y="25">05</text>
+    <text x="490" y="25">06</text>
+    <text x="566" y="25">07</text>
+    <text x="660" y="25">08</text>
+  </g>
+  <!-- Exact 4:1 reductions of the eight 256 px frames in trace5_on. -->
+  <g transform="translate(0 36)" fill="#606060">
+    <rect x="28" width="64" height="64"/>
+    <rect x="122" width="64" height="64" fill="#e0e0e0"/>
+    <rect x="198" width="64" height="64" fill="#e0e0e0"/>
+    <rect x="290" width="64" height="64" fill="#e0e0e0"/>
+    <rect x="290" y="56" width="64" height="8"/>
+    <rect x="366" width="64" height="64"/>
+    <rect x="458" width="64" height="64"/>
+    <rect x="458" width="64" height="32" fill="#e0e0e0"/>
+    <rect x="534" width="64" height="64"/>
+    <rect x="628" width="64" height="64" fill="#e0e0e0"/>
+  </g>
+  <path d="M122 107v6h140v-6 M290 107v6h140v-6 M458 107v6h140v-6" stroke="#2563c5" fill="none" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" text-anchor="middle" font-size="22" font-weight="bold" fill="#1452ad">
+    <text x="192" y="139">−74</text>
+    <text x="360" y="139">−8</text>
+    <text x="528" y="139">−37</text>
+  </g>
+</svg>
